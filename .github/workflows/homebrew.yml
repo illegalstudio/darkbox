@@ -52,7 +52,7 @@ jobs:
           python3 scripts/release_assets.py --version "${RELEASE_TAG#v}" --directory dist --formula Formula/darkbox.rb
       - name: Create Illegal Bot tap token
         id: token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e
         with:
           app-id: ${{ secrets.ILLEGAL_BOT_APP_ID }}
           private-key: ${{ secrets.ILLEGAL_BOT_PRIVATE_KEY }}
